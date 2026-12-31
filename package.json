@@ -15,7 +15,7 @@
     "test:security": "playwright test"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.2.5",
+    "@fontsource/inter": "^6.0.1",
     "@fontsource/jetbrains-mono": "^5.2.5",
     "@fontsource/space-grotesk": "^5.2.5",
     "framer-motion": "^12.4.7",

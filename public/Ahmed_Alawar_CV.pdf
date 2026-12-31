@@ -1,0 +1,175 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 7783 >>
+stream
+0.05 0.1 0.2 rg BT /F2 18 Tf 48 755 Td (AHMED ALAWAR) Tj ET
+0.06 0.32 0.65 rg BT /F2 9.8 Tf 300 758 Td (DevOps Engineer | Cloud, Network & Software Security) Tj ET
+0.3 0.36 0.46 rg BT /F1 8.8 Tf 48 738 Td (Cairo, Egypt  |  ahmedalawar8@gmail.com  |  github.com/ahmedalawar  |  linkedin.com/in/ahmedalawar) Tj ET
+0.06 0.32 0.65 RG 1.2 w 48 730 m 564 730 l S
+0.06 0.28 0.58 rg BT /F2 10.5 Tf 48 706 Td (PROFESSIONAL SUMMARY) Tj ET
+0.75 0.82 0.9 RG 0.7 w 48 701 m 564 701 l S
+0.15 0.18 0.24 rg BT /F1 9.2 Tf 48 688 Td (Communication and Electronics Engineering graduate certified in AWS and Huawei Cloud, combining) Tj ET
+0.15 0.18 0.24 rg BT /F1 9.2 Tf 48 675.5 Td (hands-on software engineering with practical cybersecurity, networking, and Linux) Tj ET
+0.15 0.18 0.24 rg BT /F1 9.2 Tf 48 663 Td (infrastructure. Experienced in building and deploying web applications and RESTful APIs using) Tj ET
+0.15 0.18 0.24 rg BT /F1 9.2 Tf 48 650.5 Td (Python, Django, Docker, and Nginx, solving offensive/defensive labs \(TryHackMe, Hack The Box,) Tj ET
+0.15 0.18 0.24 rg BT /F1 9.2 Tf 48 638 Td (Root-Me\), and teaching Ethical Hacking, OWASP Top 10, Networking, and Python across 1,000+ live) Tj ET
+0.15 0.18 0.24 rg BT /F1 9.2 Tf 48 625.5 Td (sessions.) Tj ET
+0.06 0.28 0.58 rg BT /F2 10.5 Tf 48 603 Td (CORE COMPETENCIES & TECHNICAL SKILLS) Tj ET
+0.75 0.82 0.9 RG 0.7 w 48 598 m 564 598 l S
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 585 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 585 Td (Infrastructure & OS: Linux Administration \(Ubuntu, Kali Linux\), Windows Server & Client) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 572.8 Td (Environments, VMware, Hyper-V.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 559.0999999999999 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 559.0999999999999 Td (DevOps & Automation: Docker Containerization, Nginx Web Server & Reverse Proxy, Bash,) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 546.8999999999999 Td (Python, PowerShell, Git & GitHub.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 533.1999999999998 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 533.1999999999998 Td (Cloud Platforms: AWS \(Certified Cloud Practitioner\), AWS IAM, Huawei Cloud \(HCCDA\), Cloud) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 520.9999999999998 Td (Security & VPC Fundamentals.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 507.2999999999998 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 507.2999999999998 Td (Backend Engineering: Python, Django, Django REST Framework \(DRF\), RESTful APIs, SQL) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 495.0999999999998 Td (\(MySQL, SQLite\), HTML5, CSS3.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 481.3999999999998 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 481.3999999999998 Td (Networking & Defense: TCP/IP, DNS, Routing & Switching \(CCNA Curriculum\), Site-to-Site) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 469.1999999999998 Td (VPNs, Firewalls, IPS, ACLs.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 455.49999999999983 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 455.49999999999983 Td (Cybersecurity & IAM: Identity & Access Management \(IAM / UAM\), Least Privilege, OWASP Top) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 443.29999999999984 Td (10, Ethical Hacking, CTF Labs.) Tj ET
+0.06 0.28 0.58 rg BT /F2 10.5 Tf 48 419.59999999999985 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.75 0.82 0.9 RG 0.7 w 48 414.59999999999985 m 564 414.59999999999985 l S
+0.06 0.1 0.18 rg BT /F2 9.8 Tf 48 398.59999999999985 Td (Cybersecurity, Networking & Programming Instructor \(Rank 5\) - iSchool) Tj ET
+0.32 0.38 0.48 rg BT /F1 8.8 Tf 477.6 398.59999999999985 Td (Feb 2026 - Present) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 385.59999999999985 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 385.59999999999985 Td (Delivered 1,000+ live technical sessions teaching Cybersecurity fundamentals, Ethical) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 373.39999999999986 Td (Hacking, OWASP Top 10 vulnerabilities, Firewalls, Network Defense, TCP/IP protocols, and) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 361.1999999999999 Td (Python programming.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 347.4999999999999 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 347.4999999999999 Td (Diagnose and resolve complex coding, operating system \(Windows/Linux\), network routing,) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 335.2999999999999 Td (and security lab issues for students in real time under time pressure.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 321.5999999999999 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 321.5999999999999 Td (Break down complex security architectures, access control models, and software engineering) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 309.3999999999999 Td (concepts into clear, practical lessons in both English and Arabic.) Tj ET
+0.06 0.1 0.18 rg BT /F2 9.8 Tf 48 292.69999999999993 Td (Software & Backend Engineer \(Freelance / Independent Projects\) - Self-Employed) Tj ET
+0.32 0.38 0.48 rg BT /F1 8.8 Tf 477.6 292.69999999999993 Td (Jun 2024 - Present) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 279.69999999999993 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 279.69999999999993 Td (Design, build, and maintain full-stack web applications and RESTful APIs using Python,) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 267.49999999999994 Td (Django, and MySQL/SQLite with secure session management, authentication, authorization,) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 255.29999999999995 Td (and OWASP Top 10 input validation.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 241.59999999999997 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 241.59999999999997 Td (Work daily in Linux environments, utilizing Docker for containerized deployments and) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 229.39999999999998 Td (configuring Nginx as a web server and reverse proxy to improve application security, load) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 217.2 Td (handling, and service reliability.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 203.5 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 203.5 Td (Write Python, Bash, and PowerShell scripts to automate environment setup, log checks, and) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 191.3 Td (operational workflows while managing source code via Git/GitHub.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 177.60000000000002 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 177.60000000000002 Td (Architect relational SQL schemas using OOP principles and perform systematic debugging and) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 165.40000000000003 Td (root-cause analysis across application, database, and network layers.) Tj ET
+0.06 0.28 0.58 rg BT /F2 10.5 Tf 48 141.70000000000005 Td (FEATURED PROJECTS & SECURITY LABS) Tj ET
+0.75 0.82 0.9 RG 0.7 w 48 136.70000000000005 m 564 136.70000000000005 l S
+0.06 0.1 0.18 rg BT /F2 9.8 Tf 48 120.70000000000005 Td (Secured Dual-Branch Network Topology with VPN & IPS \(Graduation Project - Grade: Excellent\)) Tj ET
+0.32 0.38 0.48 rg BT /F1 8.8 Tf 424.8 120.70000000000005 Td (VPN | IPS | Firewalls | Cisco) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 107.70000000000005 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 107.70000000000005 Td (Designed and implemented a high-availability, secured network topology connecting dual) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 95.50000000000004 Td (corporate branches using Site-to-Site VPNs, enterprise firewalls, routers, and Layer 2/3) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 83.30000000000004 Td (switches.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 69.60000000000004 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 69.60000000000004 Td (Integrated a built-in Network Intrusion Prevention System \(IPS\) as a secondary defense) Tj ET
+0.45 0.5 0.58 rg BT /F1 8 Tf 48 30 Td (Ahmed Alawar - Curriculum Vitae) Tj ET
+0.45 0.5 0.58 rg BT /F1 8 Tf 515 30 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 6127 >>
+stream
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 755 Td (layer alongside granular port/protocol Access Control Lists \(ACLs\) to inspect traffic and) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 742.8 Td (mitigate attacks in real time.) Tj ET
+0.06 0.1 0.18 rg BT /F2 9.8 Tf 48 726.0999999999999 Td (HelpDesk Lite & RESTful API Backend Systems \(github.com/ahmedalawar/Icareer_Help_desk_IT\)) Tj ET
+0.32 0.38 0.48 rg BT /F1 8.8 Tf 410.4 726.0999999999999 Td (Python | Django | Docker | Nginx) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 713.0999999999999 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 713.0999999999999 Td (Architected and deployed full-stack ticketing and REST API platforms incorporating 3-tier) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 700.8999999999999 Td (Role-Based Access Control \(Employee, Staff, Manager\), linear state machine rules, 48h SLA) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 688.6999999999998 Td (tracking, and immutable audit logs.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 674.9999999999998 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 674.9999999999998 Td (Containerized backend services with Docker and configured Nginx for reverse proxy routing,) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 662.7999999999997 Td (secure request handling, and structured status/error standardization.) Tj ET
+0.06 0.1 0.18 rg BT /F2 9.8 Tf 48 646.0999999999997 Td (FitMeal Pro - Cloud AI Web Application) Tj ET
+0.32 0.38 0.48 rg BT /F1 8.8 Tf 424.8 646.0999999999997 Td (AWS PartyRock | Cloud AI APIs) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 633.0999999999997 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 633.0999999999997 Td (Built and deployed an interactive cloud-hosted web application leveraging AWS generative) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 620.8999999999996 Td (AI services and APIs to process dynamic user inputs and generate automated nutrition and) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 608.6999999999996 Td (workout plans.) Tj ET
+0.06 0.1 0.18 rg BT /F2 9.8 Tf 48 591.9999999999995 Td (Practical Cybersecurity & System Engineering Labs) Tj ET
+0.32 0.38 0.48 rg BT /F1 8.8 Tf 415.20000000000005 591.9999999999995 Td (TryHackMe | HTB | Root-Me | ALX) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 578.9999999999995 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 578.9999999999995 Td (Actively solve CTF machines and offensive/defensive labs covering enumeration, OWASP Top) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 566.7999999999995 Td (10 exploitation, privilege escalation, traffic analysis, and Linux/Windows permission) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 554.5999999999995 Td (auditing.) Tj ET
+0.06 0.28 0.58 rg BT /F2 10.5 Tf 48 530.8999999999994 Td (EDUCATION) Tj ET
+0.75 0.82 0.9 RG 0.7 w 48 525.8999999999994 m 564 525.8999999999994 l S
+0.06 0.1 0.18 rg BT /F2 9.8 Tf 48 509.8999999999994 Td (B.Sc. in Communication and Electronics Engineering - Benha University) Tj ET
+0.32 0.38 0.48 rg BT /F1 8.8 Tf 472.8 509.8999999999994 Td (Sep 2019 - Jun 2024) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 496.8999999999994 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 496.8999999999994 Td (Graduation Project \(Grade: Excellent\): Secured Dual-Branch Corporate Network Topology with) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 484.6999999999994 Td (VPNs, Enterprise Firewalls, Cisco Routers & Switches, and built-in Network IPS.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 470.99999999999943 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 470.99999999999943 Td (Relevant Coursework: CCNA \(TCP/IP, DNS, Routing & Switching, VLANs, ACLs\), Network) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 458.79999999999944 Td (Security, Operating Systems \(Linux & Windows\), Programming Fundamentals.) Tj ET
+0.06 0.28 0.58 rg BT /F2 10.5 Tf 48 435.09999999999945 Td (CERTIFICATIONS, COURSES & PROGRAMS) Tj ET
+0.75 0.82 0.9 RG 0.7 w 48 430.09999999999945 m 564 430.09999999999945 l S
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 417.09999999999945 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 417.09999999999945 Td (AWS Certified Cloud Practitioner \(2026\) - AWS Cloud architecture, cloud security &) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 404.89999999999947 Td (compliance, AWS IAM, shared responsibility model, and least-privilege governance.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 391.1999999999995 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 391.1999999999995 Td (Huawei Cloud Certified Developer Associate \(HCCDA - Tech Essentials\) \(Mar 2026\) -) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 378.9999999999995 Td (Credential ID: HWENDCTEDA166235; enterprise networking, cloud security controls, VPCs, and) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 366.7999999999995 Td (modern IT infrastructure.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 353.0999999999995 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 353.0999999999995 Td (McKinsey Forward Program \(2026\) - Structured problem-solving, analytical thinking, digital) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 340.8999999999995 Td (adaptability, and corporate communication.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 327.19999999999953 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 327.19999999999953 Td (Nginx Web Server & Reverse Proxy Training | LinkedIn Learning \(2026\) - Web serving,) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 314.99999999999955 Td (reverse proxy architecture, load balancing, and security hardening.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 301.29999999999956 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 301.29999999999956 Td (Next Path Program - Tech Track \(Sep 2026\) - iCareer x Plan International Egypt career) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 289.09999999999957 Td (development program.) Tj ET
+0.06 0.28 0.58 rg BT /F2 9.2 Tf 52 275.3999999999996 Td (-) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 275.3999999999996 Td (AWS AI Practitioner Challenge & Vibecoding | LinkedIn Learning \(2026\) - Cloud AI solution) Tj ET
+0.15 0.18 0.24 rg BT /F1 9 Tf 64 263.1999999999996 Td (building, automated testing, and modern coding workflows.) Tj ET
+0.45 0.5 0.58 rg BT /F1 8 Tf 48 30 Td (Ahmed Alawar - Curriculum Vitae) Tj ET
+0.45 0.5 0.58 rg BT /F1 8 Tf 515 30 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000008052 00000 n 
+0000008188 00000 n 
+0000014367 00000 n 
+0000014503 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+14552
+%%EOF

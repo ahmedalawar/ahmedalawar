@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #080D1A;
+    color: #EAF2FF;
+  }
+
+  body {
+    background-color: #080D1A;
+    color: #EAF2FF;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    color: #EAF2FF;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: rgba(54, 123, 255, 0.35);
+    color: #EAF2FF;
+  }
+
+  :focus-visible {
+    outline: 2px solid #00D9FF;
+    outline-offset: 2px;
+  }
+}
+
+/* Faint Arctic Cyber technical grid */
+.arctic-grid {
+  background-image:
+    linear-gradient(to right, rgba(36, 59, 90, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 59, 90, 0.22) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.arctic-grid-subtle {
+  background-image:
+    radial-gradient(rgba(154, 170, 195, 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080D1A;
+}
+::-webkit-scrollbar-thumb {
+  background: #243B5A;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #367BFF;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

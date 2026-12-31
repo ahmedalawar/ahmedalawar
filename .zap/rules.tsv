@@ -1,0 +1,24 @@
+# OWASP ZAP Baseline Rules Configuration for AHMED.OS
+# Policy: Passive scanning only; do not silently hide genuine security issues.
+# Every non-default rule below is explicitly documented and justified.
+
+# 10035 Strict-Transport-Security Header Not Set:
+# HSTS is intentionally enabled ONLY on HTTPS production requests (via middleware
+# checking protocol / X-Forwarded-Proto: https) so local HTTP testing is not broken.
+10035	WARN	(Strict-Transport-Security Header Not Set on plain HTTP local CI target)
+
+# 10055 CSP (style-src 'unsafe-inline'):
+# Documented exception in SECURITY.md required for Framer Motion inline style transforms.
+10055	WARN	(CSP style-src unsafe-inline documented exception for Framer Motion)
+
+# 10098 Cross-Domain Misconfiguration — fail if accidentally introduced
+10098	FAIL	(Cross-Domain Misconfiguration)
+
+# 10038 Content Security Policy Header Not Set — must fail
+10038	FAIL	(Content Security Policy Header Not Set)
+
+# 10021 X-Content-Type-Options Header Missing — must fail
+10021	FAIL	(X-Content-Type-Options Header Missing)
+
+# 10020 Anti-clickjacking Header — must fail
+10020	FAIL	(Missing Anti-clickjacking Header)
